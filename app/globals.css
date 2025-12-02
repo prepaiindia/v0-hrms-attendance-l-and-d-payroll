@@ -3,7 +3,6 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* <CHANGE> Professional dark-first enterprise HRMS theme with teal accent */
 :root {
   --background: oklch(0.13 0.01 250);
   --foreground: oklch(0.95 0 0);
@@ -131,7 +130,6 @@
   }
 }
 
-/* Custom scrollbar for dark theme */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
