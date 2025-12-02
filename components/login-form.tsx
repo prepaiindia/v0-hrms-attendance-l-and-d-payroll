@@ -63,7 +63,7 @@ export function LoginForm() {
             <div className="w-12 h-12 bg-primary rounded-xl flex items-center justify-center">
               <Building2 className="w-7 h-7 text-primary-foreground" />
             </div>
-            <span className="text-2xl font-bold text-foreground">ACME HRMS</span>
+            <span className="text-2xl font-bold text-foreground">Aver People</span>
           </div>
           <p className="text-muted-foreground text-lg mt-4 max-w-md">
             Complete Human Resource Management System with AI-powered features
